@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Baholar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>📊 Baholarni boshqarish</h2>
+    <a href="index.html" class="btn">⬅️ Bosh sahifa</a>
+
+    <form id="gradeForm">
+      <input type="text" id="subject" placeholder="Fan nomi" required>
+      <input type="number" id="grade" placeholder="Baho (0-100)" required>
+      <button type="submit">Qo‘shish</button>
+    </form>
+
+    <h3>Kiritilgan baholar</h3>
+    <ul id="gradeList"></ul>
+
+    <h3>🎯 O‘rtacha ball: <span id="average">0</span></h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
